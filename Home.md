@@ -1,4 +1,4 @@
-Welcome to the AppMap extension for Visual Studio Code wiki!
+Welcome to the AppMap extension for Visual Studio Code wiki! If you don't see an answer for your question here, please [contact us on Discord](https://discord.com/invite/N9VUap6).
 
 - [Instructions for Ruby client, RSpec, Minitest and Cucumber](https://github.com/applandinc/appmap-ruby/blob/master/README.md), [FAQs](https://github.com/applandinc/appmap-ruby/wiki/Frequently-Asked-Questions)
 - [Instructions for Java client, JUnit, Maven, Maven Surefire and Gradle](https://github.com/applandinc/appmap-java/blob/master/README.md), [FAQs](https://github.com/applandinc/appmap-java/wiki/Frequently-Asked-Questions)
@@ -6,4 +6,3 @@ Welcome to the AppMap extension for Visual Studio Code wiki!
 - [Strategies for optimization of large AppMap files](https://github.com/applandinc/appland-cli/blob/master/doc/refine-appmaps.md)
 - [AppLand Opensource Framework](https://appland.org)
 - [AppMap format specification](https://github.com/applandinc/appmap)
-- [Join our community on Discord](https://discord.com/invite/N9VUap6)
