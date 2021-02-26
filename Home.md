@@ -6,7 +6,7 @@ If you don't see the topic of your interest addressed here, please [contact us o
 - Ruby client, RSpec, Minitest and Cucumber [setup instructions](https://github.com/applandinc/appmap-ruby/blob/master/README.md), [FAQs](https://github.com/applandinc/appmap-ruby/wiki/Frequently-Asked-Questions), [example app](https://github.com/land-of-apps/solidus/tree/appland)
 - Java client, JUnit, Maven, Maven Surefire and Gradle [setup instructions](https://github.com/applandinc/appmap-java/blob/master/README.md), [FAQs](https://github.com/applandinc/appmap-java/wiki/Frequently-Asked-Questions), [example app](https://github.com/land-of-apps/spring-petclinic/tree/appland)
 
-### Advanced AppMap documentation
-- [Strategies for optimization](https://github.com/applandinc/appland-cli/blob/master/doc/refine-appmaps.md) of large AppMap files
+### AppMap documentation
 - [AppLand Opensource Framework](https://appland.org)
 - [AppMap format specification](https://github.com/applandinc/appmap)
+- [Strategies for optimization](https://github.com/applandinc/appland-cli/blob/master/doc/refine-appmaps.md) of large AppMap files
