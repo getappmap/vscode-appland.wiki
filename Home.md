@@ -1,4 +1,4 @@
-## Welcome to the AppMap extension for Visual Studio Code wiki!
+## Welcome to the AppMap for Visual Studio Code wiki!
 If you don't see the topic of your interest addressed here, please [contact us on Discord](https://discord.com/invite/N9VUap6).
 
 ### AppMap client instructions and examples
